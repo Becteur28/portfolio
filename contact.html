@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio — Alexi Salvan</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DynaPuff:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- HEADER -->
+ <header>
+    <div class="header-left">
+      <a href="index.html">
+        <img src="assets/logo.png" alt="Logo" class="logo" />
+      </a>
+    </div>
+
+    <nav class="header-nav">
+      <a href="#accueil">Accueil</a>
+      <a href="#projets">Projets</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+ </header>
+
+    <section class="contact-container">
+        <h1>Contactez-moi</h1>
+        <p class="subtitle">Des questions ou des remarques ? Écrivez-moi simplement un message !</p>
+
+        <form action="message-envoye.html" method="GET" class="contact-form">
+            <div class="form-row">
+                <input type="text" name="prenom" placeholder="Prénom" required>
+                <input type="text" name="nom" placeholder="Nom" required>
+            </div>
+
+            <input type="email" name="email" placeholder="Email" required>
+
+            <textarea name="message" placeholder="Message" required></textarea>
+
+            <button type="submit" class="btn-envoyer">Envoyer</button>
+        </form>
+    </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <img src="assets/logo.png" alt="Logo" class="footer-logo" />
+    <p>© Alexi Salvan 2025 — alexi.salvan@iut-tarbes.fr — 07 68 11 54 69</p>
+    <div class="footer-icons">
+      <img src="assets/insta.png" alt="Instagram" />
+      <img src="assets/mail.png" alt="Email" />
+      <img src="assets/linkedin.png" alt="LinkedIn" />
+    </div>
+  </footer>
+
+</body>
+</html>
